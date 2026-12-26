@@ -45,10 +45,10 @@ export const site = {
 
 export const parking = [
   {
-    image: 'parking_1',
-    name: '이디야커피 주차장',
-    address: '강남구 논현로 636',
-    note: '이디야커피 이용 시 주차 가능',
+    image: 'parking_buildup',
+    name: '빌드업피트니스 주차장',
+    address: '강남구 논현로 626',
+    note: '사무실까지 도보 2분',
   },
   { image: 'parking_2', name: 'M주차타워', address: '강남구 논현로 612', note: '유료' },
   { image: 'parking_3', name: '대승유료주차장', address: '논현동 192-9', note: '유료' },
